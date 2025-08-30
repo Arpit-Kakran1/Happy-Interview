@@ -1,0 +1,66 @@
+/* Import elegant cursive fonts */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Allura&family=Alex+Brush&display=swap');
+
+/* Style for "Happy" */
+.happy-word {
+  font-family: 'Great Vibes', 'Allura', 'Alex Brush', cursive;
+  font-size: 3.8rem;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: 0.05em;
+  font-style: normal;
+  display: inline;
+  vertical-align: baseline;
+  margin-right: 0.3rem;
+}
+
+/* Style for "Interview" */
+.interview-word {
+  font-family: 'Great Vibes', 'Allura', 'Alex Brush', cursive;
+  font-size: 4rem;
+  font-weight: 400;
+  color: #2d5016;
+  line-height: 1;
+  letter-spacing: 0.05em;
+  font-style: normal;
+  display: inline;
+  vertical-align: baseline;
+  margin-right: 0.3rem;
+}
+
+/* Alternative: Different styles for each word */
+.happy-word-alt {
+  font-family: 'Allura', cursive;
+  font-size: 3.5rem;
+  font-weight: 400;
+  color: #1a4d3a; /* Slightly different green */
+}
+
+.interview-word-alt {
+  font-family: 'Great Vibes', cursive;
+  font-size: 4rem;
+  font-weight: 400;
+  color: #2d5016;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .happy-word {
+    font-size: 2.8rem;
+  }
+  
+  .interview-word {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .happy-word {
+    font-size: 2.2rem;
+  }
+  
+  .interview-word {
+    font-size: 2.5rem;
+  }
+}
